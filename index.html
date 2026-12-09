@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="header">
+        <p class="header__eyebrow">Cennik</p>
+        <h2 class="header__title">Wybierz plan dla siebie</h2>
+        <p class="header__text">Zacznij za darmo przez 14 dni. Zmień lub anuluj plan w dowolnym momencie.</p>
+        <div class="header__buttons">
+            <checkbox class="header__checkbox header__checkbox--active">Miesięcznie</checkbox>
+            <checkbox class="header__checkbox tag">Rocznie</checkbox>
+        </div>
+    </div>
+
+    <div class="cards">
+        <div class="cards__item card">
+            <div class="card__header">
+                <h3 class="card__title">Basic</h3>
+                <p class="card__text">Na start i małe projekty osobiste.</p>
+            </div>
+
+            <p class="card__price">29,99 zł<span class="card__price-period">/mies.</span></p>
+            <div class="card__line"></div>
+            <ul class="card__features">
+                <li class="card__feature">1 projekt</li>
+                <li class="card__feature">5 GB miejsca</li>
+                <li class="card__feature">Wsparcie e-mail</li>
+                <li class="card__feature">Podstawowe statystyki</li>
+            </ul>
+            <button class="button">Wybierz Basic</button>
+        </div>
+
+        <div class="cards__item card card--popular">
+            <div class="card__header">
+                <h3 class="card__title card__title--popular">Pro</h3>
+                <p class="card__text card__text--popular">Dla freelancerów i rosnących projektów.</p>
+            </div>
+            <p class="card__price card__price--popular">59 zł<span class="card__price-period card__price-period--popular">/mies.</span></p>
+            <div class="card__line"></div>
+            <ul class="card__features">
+                <li class="card__feature card__feature--popular">10 projektów</li>
+                <li class="card__feature card__feature--popular">50 GB miejsca</li>
+                <li class="card__feature card__feature--popular">Wsparcie e-mail</li>
+                <li class="card__feature card__feature--popular">Zaawansowane statystyki</li> 
+                <li class="card__feature card__feature--popular">Własna domena</li> 
+            </ul>
+            <button class="button button--inverse">Wybierz Pro</button>
+        </div>
+        
+        <div class="cards__item card">
+            <div class="card__header">
+                <h3 class="card__title">Premium</h3>
+                <p class="card__text">Dla zespołów i firm z dużymi potrzebami.</p>
+            </div>
+            <p class="card__price">99 zł<span class="card__price-period">/mies.</span></p>
+            <div class="card__line"></div>
+            <ul class="card__features">
+                <li class="card__feature">Nieograniczone projekty</li>
+                <li class="card__feature">500 GB miejsca</li>
+                <li class="card__feature">Wsparcie 24/7</li>
+                <li class="card__feature">Eksport raportów</li>
+                <li class="card__feature">Dostęp dla zespołu</li>
+            </ul>
+            <button class="button">Wybierz Premium</button>
+        </div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,139 @@
+@mixin H2-mobile {
+    font-family: Inter;
+    font-weight: 800;
+    font-style: Extra Bold;
+    font-size: 32px;
+    leading-trim: NONE;
+    line-height: 40px;
+    letter-spacing: -2%;
+    text-align: center;
+}
+
+@mixin H2-tablet {
+    font-family: Inter;
+    font-weight: 800;
+    font-style: Extra Bold;
+    font-size: 40px;
+    leading-trim: NONE;
+    line-height: 48px;
+    letter-spacing: -2%;
+    text-align: center;
+}
+
+@mixin H2-desktop {
+    font-family: Inter;
+    font-weight: 800;
+    font-style: Extra Bold;
+    font-size: 48px;
+    leading-trim: NONE;
+    line-height: 56px;
+    letter-spacing: -2%;
+    text-align: center;
+}
+
+@mixin Eyebrow {
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 20px;
+    letter-spacing: 8%;
+}
+
+@mixin Lead-mobile {
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+@mixin Lead-desktop {
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+@mixin Semi-Bold {
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 15px;
+    leading-trim: NONE;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+
+@mixin H3-Plan{
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 22px;
+    leading-trim: NONE;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+@mixin Price-mobile {
+    font-family: Inter;
+    font-weight: 800;
+    font-style: Extra Bold;
+    font-size: 40px;
+    leading-trim: NONE;
+    line-height: 48px;
+    letter-spacing: -2%;
+}
+
+@mixin Price-desktop {
+    font-family: Inter;
+    font-weight: 800;
+    font-style: Extra Bold;
+    font-size: 48px;
+    leading-trim: NONE;
+    line-height: 56px;
+    letter-spacing: -2%;
+}
+
+@mixin Body {
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15px;
+    leading-trim: NONE;
+    line-height: 22px;
+    letter-spacing: 0%;
+}
+
+$breakpoints: (
+  'mobile': 639px,
+  'tablet': 640px,
+  'desktop': 1024px
+);
+
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == 'mobile' {
+    @media (max-width: 639px) {
+      @content;
+    }
+  } @else if $breakpoint == 'tablet' {
+    @media (min-width: 640px) and (max-width: 1023px) {
+      @content;
+    }
+  } @else if $breakpoint == 'desktop' {
+    @media (min-width: 1024px) {
+      @content;
+    }
+  } @else {
+    @warn "Unknown breakpoint: #{$breakpoint}.";
+  }
+}
+    
